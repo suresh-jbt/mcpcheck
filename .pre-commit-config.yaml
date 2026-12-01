@@ -40,7 +40,7 @@ repos:
       - id: check-dependabot
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.31.1
+    rev: v1.33.1
     hooks:
       - id: zizmor                    # GitHub Actions security audit (same tool as the CI lint job)
 
